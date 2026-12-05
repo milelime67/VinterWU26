@@ -63,7 +63,7 @@ body {
     align-self: center;
     justify-self: center;
     text-align: center;
-    font-size:500%;
+    font-size:10vmin;
     color: white;
 }
 
@@ -72,13 +72,14 @@ body {
     justify-self: center;
     justify-content: center;
     align-items: center;
-    font-size:200%;
+    font-size:3vh;
     color: black;
     background-color: white;
-    width: 15rem;
-    height: 5rem;
+    width: 25vh;
+    height: 10vh;
     border-radius: 1rem;
     text-decoration: none;
+    white-space: nowrap;
 }
 .headerbutton:hover {
     background-color: black;
@@ -130,10 +131,11 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size:500%;
+    font-size:10vmin;
     font-family:bubbly;
     color: var(--lightmaincolor);
     text-decoration: none;
+    white-space: nowrap;
 }
 
 .nav1 {
@@ -152,9 +154,10 @@ body {
     display: flex;
     justify-content: right;
     align-items: center;
-    margin: 10px;
+    margin: 1vw;
     color:white;
-    font-size: 150%;
+    font-size: 3vmin;
+    white-space: nowrap;
 }
 .navlink:hover {
     color: var(--lightaltcolor)
@@ -169,7 +172,7 @@ body {
 .mainparagraph {
     color: white;
     font-family:bubbly3;
-    font-size: 150%;
+    font-size: 2vmin;
 }
 
 .aside1 {
