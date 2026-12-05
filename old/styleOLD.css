@@ -1,0 +1,129 @@
+:root {
+    --maincolor: rgba(126, 87, 194, 1);
+    --lightmaincolor: rgba(207, 179, 255, 1);
+    --darkmaincolor: rgb(89, 22, 130);
+    --altcolor: #56C4A8;
+    --lightaltcolor: #9ff1f8;
+    --darkaltcolor: #026455;
+    /*--altcolor: #C2BD57;
+    --lightaltcolor: #dbf497;
+    --darkaltcolor: #856513;*/
+}
+
+@font-face {
+    font-family: bubbly;
+    src: url(../misc/spicy-sale.regular.ttf);
+}
+
+@font-face {
+    font-family: bubbly2;
+    src: url(../misc/matcha-mint.regular.ttf);
+}
+
+body {
+    background-image: url(../img/bg2.png);
+    background-size: cover;
+    font-family:bubbly2;
+}
+
+.wrapper {
+    display: grid;
+    margin: auto;
+    margin-top: 2rem;
+    width: 90%;
+    height: 90%;
+    border: 5px black solid;
+    border-radius: 5px;
+    background-color: var(--lightmaincolor);
+    grid-template-columns: 30% 1fr 30%;
+    grid-template-rows: 25vh 10vh 10vh 65vh 10vh 50vh 6vh;
+    grid-template-areas:
+    'hd hd hd'
+    '.  nv . '
+    'wv wv wv'
+    'mn mn mn'
+    'w2 w2 w2'
+    's1 s1 s1'
+    'ft ft ft'
+}
+
+.header1 {
+    grid-area: hd;
+    display: grid;
+}
+
+.headertext {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 500%;
+    font-family:bubbly;
+}
+
+.waves {
+    grid-area: wv;
+    display: grid;
+    height: 100%;
+    width: 100%;
+}
+
+.waves2 {
+    grid-area: w2;
+    background-color: var(--maincolor);
+    display: grid;
+    height: 100%;
+    width: 100%;
+}
+
+.nav1 {
+    grid-area: nv;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--altcolor);
+    border: 5px var(--darkaltcolor) solid;
+    border-radius: 5px;
+    
+}
+
+.navlink {
+    margin: 10px;
+    color:var(--darkaltcolor)
+}
+.navlink:hover {
+    color: var(--lightaltcolor)
+}
+
+.main1 {
+    grid-area: mn;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--maincolor);
+}
+
+.bobabutton {
+    height: 90%;
+    width: 50%;
+    margin: 2rem;
+    border: 5px black solid
+}
+
+
+.div1 {
+    grid-area: dv;
+    display: grid;
+    background-color: blue;
+}
+
+.section1 {
+    grid-area: s1;
+    display: grid;
+    background-color: var(--darkmaincolor);
+}
+
+.footer1 {
+    grid-area: ft;
+    display: grid;
+    background-color: aquamarine;
+}
