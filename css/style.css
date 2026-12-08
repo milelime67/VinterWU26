@@ -2,9 +2,10 @@
     --maincolor: rgba(126, 87, 194, 1);
     --lightmaincolor: rgba(207, 179, 255, 1);
     --darkmaincolor: rgb(89, 22, 130);
-    --altcolor: #56C4A8;
-    --lightaltcolor: #9ff1f8;
-    --darkaltcolor: #026455;
+    --darkermaincolor: rgb(49, 0, 62);
+    --altcolor: #C2BD57;
+    --lightaltcolor: #dce7a2;
+    --darkaltcolor: #5c4f07;
     /*--altcolor: #C2BD57;
     --lightaltcolor: #dbf497;
     --darkaltcolor: #856513;*/
@@ -26,12 +27,36 @@
 }
 
 body {
-    background-image: url(../img/bg2.png);
-    background-size: cover;
+    background-color: var(--lightmaincolor);
     font-family:bubbly2;
 }
 
 .wrapper {
+    display: grid;
+    background-image: url(../img/bg2.png);
+    background-size: cover;
+    margin: auto;
+    /*margin-top: 2rem;*/
+    width: 100%;
+    height: 100%;
+    /*border: 5px black solid;*/
+    border-radius: 1rem;
+    /*background-color: var(--lightmaincolor);*/
+    grid-template-columns: 40% 1fr 30%;
+    grid-template-rows: 10vh 90vh 10vh 10vh 50vh 10vh 50vh 10vh 10vh;
+    grid-template-areas:
+    'lg nv  nv'
+    'hd hd hd'
+    'w3 w3 w3'
+    'wv wv wv'
+    'mn mn as'
+    'w2 w2 w2'
+    's1 s1 a2'
+    'w4 w4 w4'
+    'ft ft ft'
+}
+
+.wrapper2 {
     display: grid;
     margin: auto;
     /*margin-top: 2rem;*/
@@ -40,22 +65,19 @@ body {
     /*border: 5px black solid;*/
     border-radius: 5px;
     /*background-color: var(--lightmaincolor);*/
-    grid-template-columns: 40% 1fr 40%;
-    grid-template-rows: 10vh 90vh 10vh 10vh 50vh 10vh 6vh;
+    grid-template-columns: 40% 1fr 30%;
+    grid-template-rows: 10vh 90vh 10vh 10vh 50vh 10vh 50vh 10vh 10vh;
     grid-template-areas:
-    'lg .  nv'
-    'hd hd hd'
-    'w3 w3 w3'
-    'wv wv wv'
-    'mn mn as'
-    'w2 w2 w2'
-    's1 s1 s1'
-    'ft ft ft'
+    'lg nv nv'
 }
 
 .header1 {
     grid-area: hd;
     display: grid;
+}
+
+.header2 {
+    background-color: white;
 }
 
 .headertext {
@@ -119,6 +141,14 @@ body {
     width: 100%;
 }
 
+.waves4 {
+    grid-area: w4;
+    display: grid;
+    background-color: var(--darkmaincolor);
+    height: 100%;
+    width: 100%;
+}
+
 .logo {
     grid-area: lg;
     display: flex;
@@ -160,7 +190,7 @@ body {
     white-space: nowrap;
 }
 .navlink:hover {
-    color: var(--lightaltcolor)
+    color: var(--lightmaincolor)
 }
 
 .main1 {
@@ -172,16 +202,28 @@ body {
 .mainparagraph {
     color: white;
     font-family:bubbly3;
-    font-size: 2vmin;
+    font-size: 2.5vmin;
 }
 
 .aside1 {
-    grid-area: as
+    grid-area: as;
+    padding-right: 2rem;
+    padding-bottom: 1rem;
+    background-color: var(--maincolor);
+}
+
+.aside2 {
+    grid-area: a2;
+    padding-right: 2rem;
+    padding-bottom: 1rem;
+    background-color: var(--darkmaincolor);
 }
 
 .asideimg {
     width: 100%;
     height: 100%;
+    border: var(--darkermaincolor) 5px solid;
+    border-radius: 1rem;
 }
 
 .bobabutton {
@@ -201,11 +243,17 @@ body {
 .section1 {
     grid-area: s1;
     display: grid;
+    padding: 2rem;
     background-color: var(--darkmaincolor);
 }
 
 .footer1 {
     grid-area: ft;
-    display: grid;
-    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    background-color: var(--altcolor);
+}
+
+.footertext {
+    color: var(--darkaltcolor);
 }
