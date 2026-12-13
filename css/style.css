@@ -66,13 +66,68 @@ body {
     border-radius: 5px;
     /*background-color: var(--lightmaincolor);*/
     grid-template-columns: 40% 1fr 30%;
-    grid-template-rows: 10vh 20vh 55vh 65vh;
+    grid-template-rows: 10vh 20vh 50vh 60vh;
     grid-template-areas:
     'lg nv nv'
     'hd hd hd'
     'mn mn mn'
     'sc sc sc'
     'ft ft ft'
+}
+
+.wrapper3 {
+    display: grid;
+    margin: auto;
+    width: 100%;
+    height: 100%;
+    background-color: var(--maincolor);
+    border-radius: 5px;
+    grid-template-columns: 30% 10% 1fr 30%;
+    grid-template-rows: 10vh 70vh 10vh 10vh;
+    grid-template-areas:
+    'lg lg nv nv'
+    'im tx tx by'
+    'w3 w3 w3 by'
+    'ft ft ft by'
+}
+
+.buyimage {
+    grid-area: im;
+    padding: 2rem;
+}
+
+.image1 {
+    width: 100%;
+    height: 100%;
+    border-radius: 10rem;
+}
+
+.buytext {
+    grid-area: tx;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem;
+    color: white;
+}
+
+.buyheader {
+    font-size: 6vmin;
+}
+
+.buyparagraph {
+    font-size: 3vmin;
+}
+
+.buybuy {
+    grid-area: by;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--darkmaincolor);
+    /*background-image: radial-gradient(var(--darkmaincolor), var(--darkermaincolor));*/
+    color: white;
 }
 
 .header1 {
@@ -112,6 +167,7 @@ body {
     border-radius: 1rem;
     text-decoration: none;
     white-space: nowrap;
+    margin: 1rem;
 }
 .headerbutton:hover {
     background-color: black;
@@ -284,9 +340,9 @@ footer {
     background-color: var(--altcolor);
 }
 
-
 .footertext {
     color: var(--darkaltcolor);
+    font-size: 2.5vmin;
 }
 
 .blacktext {
@@ -303,10 +359,14 @@ footer {
 
 .card {
     color: black;
+    display: flex;
+    flex-direction: column;
     background: white;
     width: 30vmin;
+    height: 45vmin;
     margin: 10px;
     border-radius: 15px;
+    font-size: 1.5vmin;
 }
 
 .card p, h2 {
@@ -320,11 +380,12 @@ footer {
     display: block;
     text-align: center;
     margin: 20px 20px;
+
 }
 
 .card-image {
     background-color: white;
-    height: 200px;
+    height: 45%;
     margin-bottom: 15px;
     background-size: cover;
     border-radius: 15px 15px 0 0;
