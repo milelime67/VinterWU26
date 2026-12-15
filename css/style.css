@@ -33,7 +33,7 @@ body {
 
 .wrapper {
     display: grid;
-    background-image: url(../img/bg2.png);
+    background-image: url(../img/background.jpg);
     background-size: cover;
     margin: auto;
     /*margin-top: 2rem;*/
@@ -398,7 +398,7 @@ footer {
     margin-bottom: 15px;
     background-size: cover;
     border-radius: 15px 15px 0 0;
-    background-image: url('../img/boba3.png');
+    background-image: url('../img/boba.jpg');
 }
 .card:hover {
     background-color: var(--darkmaincolor);
