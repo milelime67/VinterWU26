@@ -168,13 +168,13 @@ body {
     text-decoration: none;
     white-space: nowrap;
     margin: 1rem;
+    transition: all 0.25s ease
 }
 .headerbutton:hover {
     background-color: black;
     color: white;
     cursor: pointer;
     transform: scale(1.2);
-    transition: all 0.25s ease
 }
 
 .waveswhite {
@@ -283,6 +283,8 @@ body {
     grid-area: as;
     padding-right: 2rem;
     padding-bottom: 1rem;
+    display: flex;
+    justify-content: right;
     background-color: var(--maincolor);
 }
 
@@ -290,11 +292,13 @@ body {
     grid-area: a2;
     padding-right: 2rem;
     padding-bottom: 1rem;
+    display: flex;
+    justify-content: right;
     background-color: var(--darkmaincolor);
 }
 
 .asideimg {
-    width: 100%;
+    /*width: 100%;*/
     height: 100%;
     border: var(--darkermaincolor) 5px solid;
     border-radius: 1rem;
@@ -367,6 +371,7 @@ footer {
     margin: 10px;
     border-radius: 15px;
     font-size: 1.5vmin;
+    transition: all 0.1s ease
 }
 
 .card p, h2 {
@@ -396,7 +401,6 @@ footer {
     color: white;
     cursor: pointer;
     transform: scale(1.03);
-    transition: all 0.1s ease
 }
 
 a {
