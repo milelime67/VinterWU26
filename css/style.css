@@ -91,6 +91,10 @@ body {
     'ft ft ft by'
 }
 
+.textoutline {
+    text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000;
+}
+
 .buyimage {
     grid-area: im;
     padding: 2rem;
